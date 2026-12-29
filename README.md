@@ -1,11 +1,11 @@
 <div align="center">
-  <p><a href="https://github.com/teamsazen/tasbih-counter/releases/latest"><img src=".github/readme/icon.png" alt="Tasbih Counter app icon: a loop of white prayer beads on black" width="112" height="112"></a></p>
+  <p><a href="https://github.com/teamsazen/tasbihcounter/releases/latest"><img src=".github/readme/icon.png" alt="Tasbih Counter app icon: a loop of white prayer beads on black" width="112" height="112"></a></p>
   <h1>Tasbih Counter</h1>
   <p>A tasbih you don't have to look at.<br>Your thumb counts, and vibration tells you where you are.</p>
-  <p><a href="https://github.com/teamsazen/tasbih-counter/releases/latest"><img src="https://img.shields.io/badge/Download%20APK-111113?style=for-the-badge&logo=android&logoColor=white" alt="Download the APK" height="44"></a>
+  <p><a href="https://github.com/teamsazen/tasbihcounter/releases/latest"><img src="https://img.shields.io/badge/Download%20APK-111113?style=for-the-badge&logo=android&logoColor=white" alt="Download the APK" height="44"></a>
   <a href="https://tasbihcounter.teamsazen.com"><img src="https://img.shields.io/badge/Open%20the%20web%20counter-E5E6E8?style=for-the-badge" alt="Open the web counter" height="44"></a></p>
   <p>
-    <a href="https://github.com/teamsazen/tasbih-counter/releases/latest"><img src="https://img.shields.io/github/v/release/teamsazen/tasbih-counter?label=release&color=111113" alt="Latest release"></a>
+    <a href="https://github.com/teamsazen/tasbihcounter/releases/latest"><img src="https://img.shields.io/github/v/release/teamsazen/tasbihcounter?label=release&color=111113" alt="Latest release"></a>
     <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 8.0 and up">
     <img src="https://img.shields.io/badge/iPhone-iOS%2026%2B-111113?logo=apple&logoColor=white" alt="iPhone, iOS 26 and up">
     <img src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin and Jetpack Compose">
@@ -71,7 +71,7 @@ like any other. Vibration can be soft, medium or strong.
 
 ## Install
 
-**Android.** Download the APK from the [latest release](https://github.com/teamsazen/tasbih-counter/releases/latest)
+**Android.** Download the APK from the [latest release](https://github.com/teamsazen/tasbihcounter/releases/latest)
 and open it on your phone. Android may ask you to allow installs from your
 browser. Newer versions install over the old one and keep your counts.
 
@@ -91,8 +91,8 @@ What changed in each version is in the [changelog](CHANGELOG.md).
 You need JDK 21 and the Android SDK.
 
 ```bash
-git clone https://github.com/teamsazen/tasbih-counter.git
-cd tasbih-counter/android
+git clone https://github.com/teamsazen/tasbihcounter.git
+cd tasbihcounter/android
 ./gradlew test             # counting rules, streaks and reminder times
 ./gradlew installDebug     # run it on your phone
 ```
@@ -120,7 +120,7 @@ Developer team that can use App Groups: the app and its widget share the counts
 through one.
 
 ```bash
-cd tasbih-counter/ios
+cd tasbihcounter/ios
 (cd TasbihCore && swift test)                                # counting rules, swipes and streaks
 cp Config/Local.xcconfig.example Config/Local.xcconfig       # put your team ID in it
 xcodegen && open TasbihCounter.xcodeproj

@@ -1,5 +1,5 @@
-const RELEASES = 'https://github.com/teamsazen/tasbih-counter/releases';
-const LATEST = 'https://api.github.com/repos/teamsazen/tasbih-counter/releases/latest';
+const RELEASES = 'https://github.com/teamsazen/tasbihcounter/releases';
+const LATEST = 'https://api.github.com/repos/teamsazen/tasbihcounter/releases/latest';
 
 /** The newest APK, or the release page when GitHub does not answer. */
 async function newestApk() {

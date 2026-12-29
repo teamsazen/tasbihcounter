@@ -1,4 +1,4 @@
-export const repo = 'https://github.com/teamsazen/tasbih-counter';
+export const repo = 'https://github.com/teamsazen/tasbihcounter';
 export const changelog = `${repo}/blob/main/CHANGELOG.md`;
 
 export const materials = [

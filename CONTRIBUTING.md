@@ -21,7 +21,7 @@ Please do **not** send:
 - Religious content without a source
 - Changes to the name, logo, icon or branding (see [BRANDING.md](BRANDING.md))
 
-Not sure? [Open an issue](https://github.com/teamsazen/tasbih-counter/issues) first.
+Not sure? [Open an issue](https://github.com/teamsazen/tasbihcounter/issues) first.
 
 ## Rules for a pull request
 
@@ -42,7 +42,7 @@ before and after screenshots for anything visible.
 
 ## Reporting a problem
 
-Open an [issue](https://github.com/teamsazen/tasbih-counter/issues) with what
+Open an [issue](https://github.com/teamsazen/tasbihcounter/issues) with what
 happened, what you expected, the steps to make it happen again, your phone and
 Android version, and the app version from the bottom of Settings.
 

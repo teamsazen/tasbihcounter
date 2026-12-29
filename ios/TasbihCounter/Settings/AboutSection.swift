@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct AboutSection: View {
-    private let changelog = URL(string: "https://github.com/teamsazen/tasbih-counter/blob/main/CHANGELOG.md")
+    private let changelog = URL(string: "https://github.com/teamsazen/tasbihcounter/blob/main/CHANGELOG.md")
     private let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
 
     var body: some View {
