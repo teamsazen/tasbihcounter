@@ -192,8 +192,8 @@ Free and open source, with no ads.
     </td>
     <td align="center" valign="top" width="25%">
       <br>
-      <a href="https://github.com/teamsazen/urdu-audio-quran"><img src=".github/readme/apps/urdu-audio-quran.png" alt="Urdu Audio Quran app icon" width="96" height="96"></a><br><br>
-      <a href="https://github.com/teamsazen/urdu-audio-quran"><b>Urdu Audio Quran</b></a><br>
+      <a href="https://github.com/teamsazen/urduaudioquran"><img src=".github/readme/apps/urdu-audio-quran.png" alt="Urdu Audio Quran app icon" width="96" height="96"></a><br><br>
+      <a href="https://github.com/teamsazen/urduaudioquran"><b>Urdu Audio Quran</b></a><br>
       <b>Shamshad Ali Khan</b><br><br>
       Hear the Urdu translation and read each word as it is spoken<br><br>
     </td>
