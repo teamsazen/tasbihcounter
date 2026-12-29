@@ -3,6 +3,11 @@
 What changed in Tasbih Counter, newest first. The app opens this page from
 **Settings → What's new**.
 
+## 1.2.1
+
+- The app keeps finding new versions after our page on GitHub moves to a shorter
+  name
+
 ## 1.2.0
 
 - A swipe feels smoother: the bead moves exactly as far as your finger, without

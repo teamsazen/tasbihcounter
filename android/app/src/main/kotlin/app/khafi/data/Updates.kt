@@ -91,7 +91,7 @@ class Updates(context: Context) {
             connection.setRequestProperty("Accept", "application/vnd.github+json")
             if (connection.responseCode != HttpURLConnection.HTTP_OK) return null
             val release = json.decodeFromString<Release>(connection.inputStream.bufferedReader().use { it.readText() })
-            val apk = release.assets.map { it.url }.firstOrNull { it.startsWith(DOWNLOADS) && it.endsWith(".apk") } ?: return null
+            val apk = apkIn(release.assets.map { it.url }) ?: return null
             return Update(release.tag.removePrefix("v"), apk)
         } finally {
             connection.disconnect()
@@ -107,7 +107,6 @@ class Updates(context: Context) {
     companion object {
         const val CHANGELOG = "https://github.com/teamsazen/tasbih-counter/blob/main/CHANGELOG.md"
         private const val LATEST = "https://api.github.com/repos/teamsazen/tasbih-counter/releases/latest"
-        private const val DOWNLOADS = "https://github.com/teamsazen/tasbih-counter/releases/download/"
         private const val DAY = 24 * 60 * 60 * 1000L
         private const val CHECKED = "checked"
         private const val VERSION = "version"
@@ -116,3 +115,10 @@ class Updates(context: Context) {
         private val json = Json { ignoreUnknownKeys = true }
     }
 }
+
+/** Our own APK among the files of a release. The repository is moving to a shorter name, so both count. */
+internal fun apkIn(urls: List<String>): String? = urls.firstOrNull { url ->
+    url.endsWith(".apk") && DOWNLOADS.any(url::startsWith)
+}
+
+private val DOWNLOADS = listOf("tasbih-counter", "tasbihcounter").map { "https://github.com/teamsazen/$it/releases/download/" }
